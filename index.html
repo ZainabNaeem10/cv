@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zainab Naeem - CV</title>
+<style>
+  @page {
+    size: A4;
+    margin: 0;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Calibri', 'Carlito', 'Liberation Sans', Arial, sans-serif;
+    font-size: 10pt;
+    line-height: 1.35;
+    color: #1a1a1a;
+    background: white;
+    width: 210mm;
+    min-height: 297mm;
+    max-height: 297mm;
+    overflow: hidden;
+    padding: 12mm 16mm 10mm 16mm;
+  }
+
+  .name {
+    text-align: center;
+    font-size: 22pt;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 1px;
+  }
+  .subtitle {
+    text-align: center;
+    font-size: 10.5pt;
+    color: #333;
+    margin-bottom: 3px;
+  }
+  .contact {
+    text-align: center;
+    font-size: 9pt;
+    color: #333;
+    margin-bottom: 2px;
+  }
+  .contact a { color: #333; text-decoration: none; }
+
+  .section-title {
+    font-size: 10.5pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 1.5px solid #1a1a1a;
+    padding-bottom: 2px;
+    margin-top: 6px;
+    margin-bottom: 3px;
+  }
+
+  .about {
+    font-size: 9.5pt;
+    line-height: 1.4;
+    margin-bottom: 0;
+  }
+
+  .edu-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+  }
+  .edu-title { font-weight: 700; font-size: 10pt; }
+  .edu-date { font-size: 9.5pt; font-style: italic; white-space: nowrap; }
+  .edu-detail { font-size: 9.5pt; color: #333; margin-bottom: 3px; }
+
+  .project-tech {
+    font-size: 9pt;
+    font-style: italic;
+    color: #444;
+    margin-bottom: 0;
+  }
+  .project-title {
+    font-weight: 700;
+    font-size: 10pt;
+    margin-bottom: 1px;
+  }
+  .project-desc {
+    font-size: 9.5pt;
+    line-height: 1.3;
+    margin-bottom: 4px;
+  }
+
+  .exp-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+  }
+  .exp-company { font-weight: 700; font-size: 10pt; }
+  .exp-date { font-size: 9.5pt; font-style: italic; white-space: nowrap; }
+  .exp-role { font-style: italic; font-size: 9.5pt; color: #333; }
+  .exp-desc { font-size: 9.5pt; line-height: 1.3; margin-bottom: 3px; }
+
+  .skills-line {
+    font-size: 9.5pt;
+    line-height: 1.4;
+    margin-bottom: 1px;
+  }
+  .skills-label { font-weight: 700; }
+
+  .cert-line, .award-line {
+    font-size: 9.5pt;
+    line-height: 1.4;
+    margin-bottom: 1px;
+  }
+
+  .lang-line {
+    font-size: 9.5pt;
+    line-height: 1.35;
+  }
+
+  ul { padding-left: 14px; }
+  ul li { font-size: 9.5pt; line-height: 1.4; margin-bottom: 1px; }
+</style>
+</head>
+<body>
+
+<div class="name">Zainab Naeem</div>
+<div class="subtitle">Software Engineer</div>
+<div class="contact">+92 331 5672835 &middot; zainabnaeem1004@gmail.com &middot; Rawalpindi, Pakistan</div>
+<div class="contact">github.com/ZainabNaeem10 &middot; linkedin.com/in/zainab-naeem-699a38309</div>
+
+<div class="section-title">About Me</div>
+<div class="about">
+Software Engineering student at NUCES FAST with hands-on experience building full-stack systems using Python (FastAPI, Django), JavaScript/TypeScript (React, Node.js, Express), and Docker. Built RESTful APIs, data pipelines, and map-based UIs with Leaflet. Two internships delivering production-grade web applications; ranked 2nd among all interns at National CERT. CGPA 3.31/4.0.
+</div>
+
+<div class="section-title">Education</div>
+<div class="edu-row">
+  <span class="edu-title">BS Software Engineering &mdash; NUCES FAST, Islamabad</span>
+  <span class="edu-date">2023 &ndash; Present</span>
+</div>
+<div class="edu-detail">CGPA: 3.31/4.00</div>
+
+<div class="section-title">Projects</div>
+
+<div class="project-tech">Python &middot; FastAPI &middot; Node.js &middot; Express &middot; MongoDB &middot; Docker | github.com/ZainabNaeem10/DukaanBot</div>
+<div class="project-title">DukaanBot &mdash; AI Sales Assistant</div>
+<div class="project-desc">
+Built an AI-powered chatbot with a FastAPI microservice (async routes, Pydantic models) for the GenAI pipeline, a Node.js/Express backend with MongoDB, and Docker Compose orchestrating 3 services. Includes automated test suite with Python unittest and catalog-grounded multilingual responses.
+</div>
+
+<div class="project-tech">Python &middot; Django &middot; React &middot; Leaflet &middot; Vercel | github.com/ZainabNaeem10/Trip-Planner</div>
+<div class="project-title">ELD Trip Planner &mdash; Route Optimization App</div>
+<div class="project-desc">
+Developed a full-stack trip planning application with Leaflet map visualization, generating optimized routes and FMCSA-compliant daily log sheets with Hours-of-Service simulation, driving limits, mandatory breaks, and fuel stop planning.
+</div>
+
+<div class="project-tech">React &middot; Node.js &middot; Express.js &middot; MongoDB &middot; JWT | github.com/ZainabNaeem10/task-manager</div>
+<div class="project-title">Task Management System</div>
+<div class="project-desc">
+Engineered a MERN task platform with 16 RESTful API endpoints, 3-tier role-based access (Admin, Creator, Assignee), JWT auth, and a 3-stage task workflow across paginated, filterable views.
+</div>
+
+<div class="section-title">Work Experience</div>
+
+<div class="exp-row">
+  <span class="exp-company">National CERT Pakistan, Islamabad (Remote)</span>
+  <span class="exp-date">Jul 2026 &ndash; Sep 2026</span>
+</div>
+<div class="exp-role">Project Management Intern</div>
+<div class="exp-desc">
+Contributed to project planning, scheduling, and coordination. Ranked 2nd among all interns.
+</div>
+
+<div class="exp-row">
+  <span class="exp-company">Itsolera Pvt Ltd, Islamabad (Remote)</span>
+  <span class="exp-date">Jan 2026 &ndash; Apr 2026</span>
+</div>
+<div class="exp-role">Web Developer &mdash; Internship</div>
+<div class="exp-desc">
+Delivered 3 full-stack web applications (MERN &amp; LAMP), improving application scalability by 10% through optimised backend architecture and database integration.
+</div>
+
+<div class="exp-row">
+  <span class="exp-company">Software Engineering Society (SES), NUCES-FAST</span>
+  <span class="exp-date">Aug 2025 &ndash; May 2026</span>
+</div>
+<div class="exp-role">Team Lead &mdash; Information &amp; Coordination</div>
+<div class="exp-desc">
+Directed a team of 8 across 2 semesters, coordinating 4+ society events and managing front-desk operations for 200+ total attendees.
+</div>
+
+<div class="section-title">Skills</div>
+<div class="skills-line"><span class="skills-label">Languages &amp; Frameworks:</span> Python, JavaScript, TypeScript, FastAPI, Django, React, Node.js, Express.js, PHP, C++, HTML/CSS</div>
+<div class="skills-line"><span class="skills-label">Databases, APIs &amp; Tools:</span> MongoDB, MySQL, PostgreSQL, REST APIs, JWT/OAuth2, Mongoose, Git, Docker, Leaflet, Postman</div>
+<div class="skills-line"><span class="skills-label">Technical:</span> CI/CD (GitHub Actions), Agile/Scrum, Containerization (Docker Compose), Software Testing (Cypress, PHPUnit, unittest), API Design &amp; Documentation</div>
+<div class="skills-line"><span class="skills-label">Soft Skills:</span> Team Work, Leadership, Public Speaking, Problem Solving, Time Management</div>
+
+<div class="section-title">Certifications</div>
+<div class="cert-line">AWS Certified Cloud Practitioner &mdash; Amazon Web Services (Dec 2026)</div>
+<div class="cert-line">Skyscanner &ndash; Software Engineering Job Simulation &mdash; Forage</div>
+
+<div class="section-title">Awards &amp; Achievements</div>
+<ul>
+  <li>Dean's List &mdash; Fall 2025 NUCES-FAST Islamabad, Apr 2026 &mdash; Ranked in top 5% of cohort, GPA 3.73/4.0.</li>
+  <li>Dean's List &mdash; Spring 2026 NUCES-FAST Islamabad &mdash; GPA 3.58/4.0.</li>
+  <li>Best Member &mdash; SOVENTURE'25 SES, Dec 2025 &mdash; Selected from 45+ event staff for exceptional delivery as Event Head.</li>
+</ul>
+<div style="font-size: 9.5pt; margin-top: 4px;"><span class="skills-label">Languages:</span> English &middot; Urdu &middot; Punjabi</div>
+
+</body>
+</html>
